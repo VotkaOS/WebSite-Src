@@ -1,0 +1,94 @@
+<?fati
+$os = "VotkaOS";
+$system = "VotkaOS | Fati-Language | Panel-F";
+$year = date("Y");
+$github = "https://github.com/VotkaOS/Open-Source";
+
+// Change these numbers to match your real progress
+$progress = array(
+    "Kernel and boot" => 70,
+    "Shell and commands" => 60,
+    "File system and saving data" => 45,
+    "First-run setup" => 40,
+    "Games (Snake and Chess)" => 55
+);
+
+$features = array(
+    "A standalone system that needs no other OS",
+    "Linux-style commands with history and Tab completion",
+    "First-run setup for your name and time zone",
+    "Built-in games, including Snake and Chess"
+);
+
+// Add more creators here: "Name" => "profile link"
+$creators = array(
+    "BenyVotka" => "https://github.com/BenyVK",
+    "AbolTB" => "https://github.com/AbolTB"
+);
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><?fati echo $os; ?> is under construction</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #0b1f8f; color: #e8ecff;
+    font-family: "Lucida Console", "DejaVu Sans Mono", Consolas, monospace;
+    line-height: 1.6; padding: 24px;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  .bar { background: #c9cede; color: #0b1f8f; padding: 4px 12px; display: flex; justify-content: space-between; }
+  h1 { font-size: clamp(2.2rem, 9vw, 4.5rem); line-height: 1.1; margin: 56px 0 16px; }
+  .cursor { display: inline-block; width: .55em; height: .12em; background: #ffe45c; animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+  h2 { color: #ffe45c; font-size: 1.2rem; margin: 48px 0 16px; }
+  .row { margin-bottom: 14px; }
+  .label { display: flex; justify-content: space-between; gap: 12px; }
+  .track { height: 16px; border: 2px solid #e8ecff; padding: 2px; }
+  .fill { height: 100%; background: repeating-linear-gradient(90deg, #ffe45c 0 8px, transparent 8px 11px); }
+  ul { padding-left: 20px; }
+  a.button { display: inline-block; margin-top: 40px; background: #c9cede; color: #0b1f8f; padding: 10px 18px; text-decoration: none; box-shadow: 6px 6px 0 #000; }
+  a.button:hover, a.button:focus-visible { background: #ffe45c; }
+  a.creator { color: #e8ecff; }
+  footer { margin-top: 56px; opacity: .75; }
+</style>
+</head>
+<body>
+<main>
+  <div class="bar"><span><?fati echo $os; ?> Setup</span><span>Building...</span></div>
+
+  <h1><?fati echo $os; ?> is under construction <span class="cursor"></span></h1>
+  <p>We are building a small x86 operating system from scratch in C. It is not ready yet, but it is growing.</p>
+
+  <h2>Build progress</h2>
+  <?fati foreach ($progress as $name => $percent) { ?>
+    <div class="row">
+      <div class="label"><span><?fati echo $name; ?></span><span><?fati echo $percent; ?>%</span></div>
+      <div class="track"><div class="fill" style="width: <?fati echo $percent; ?>%"></div></div>
+    </div>
+  <?fati } ?>
+
+  <h2>What we are working toward</h2>
+  <ul>
+    <?fati foreach ($features as $feature) { ?>
+      <li><?fati echo $feature; ?></li>
+    <?fati } ?>
+  </ul>
+
+  <h2>Created by</h2>
+  <ul>
+    <?fati foreach ($creators as $person => $link) { ?>
+      <li><a class="creator" href="<?fati echo $link; ?>"><?fati echo $person; ?></a></li>
+    <?fati } ?>
+  </ul>
+
+  <a class="button" href="<?fati echo $github; ?>">Follow the project on GitHub</a>
+
+  <footer>&copy; <?fati echo $year; ?> <?fati echo $system; ?></footer>
+</main>
+</body>
+</html>
