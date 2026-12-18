@@ -27,11 +27,10 @@ The whole site is a single template file. The Fati code at the top holds all the
 
 ```
 .
-├── index.fati     # The page (data + HTML template)
+├── src/
+│   └── index.fati # The page (data + HTML template)
 └── README.md
 ```
-
-> Rename `index.fati` to match your actual file name if it differs.
 
 ## Fati syntax used
 
@@ -69,7 +68,8 @@ $features = array(
     "A standalone system that needs no other OS",
     "Linux-style commands with history and Tab completion",
     "First-run setup for your name and time zone",
-    "Built-in games, including Snake and Chess"
+    "Built-in games, including Snake and Chess",
+    "Library manager (vk) with installable plugins"
 );
 ```
 

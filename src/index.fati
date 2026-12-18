@@ -17,7 +17,8 @@ $features = array(
     "A standalone system that needs no other OS",
     "Linux-style commands with history and Tab completion",
     "First-run setup for your name and time zone",
-    "Built-in games, including Snake and Chess"
+    "Built-in games, including Snake and Chess",
+    "Library manager (vk) with installable plugins"
 );
 
 // Add more creators here: "Name" => "profile link"
