@@ -6,6 +6,13 @@ VotkaOS is a small, standalone x86 operating system built from scratch in C. Thi
 
 **https://github.com/VotkaOS/Open-Source**
 
+## Powered by
+
+This website runs on the **Fati** engine and is built with the following projects:
+
+- **FATILanguage**: the Fati language engine, https://github.com/FATILanguage
+- **Panel-F**: https://github.com/BenyVK/Panel-F
+
 ## What this page shows
 
 - A retro blue "setup screen" style landing page
@@ -93,7 +100,7 @@ $github = "https://github.com/VotkaOS/Open-Source";
    git clone https://github.com/VotkaOS/WebSite-Src.git
    cd WebSite-Src
    ```
-2. Serve the folder with a Fati-compatible runtime (Panel-F).
+2. Serve the folder with the Fati engine ([FATILanguage](https://github.com/FATILanguage)) through [Panel-F](https://github.com/BenyVK/Panel-F). See their repositories for setup instructions.
 3. Open the page in your browser.
 
 ## Design notes
@@ -112,5 +119,7 @@ Suggestions and fixes are welcome. Open an issue or a pull request, and for anyt
 
 - [BenyVotka](https://github.com/BenyVK)
 - [AbolTB](https://github.com/AbolTB)
+
+Powered by [FATILanguage](https://github.com/FATILanguage) and [Panel-F](https://github.com/BenyVK/Panel-F).
 
 &copy; VotkaOS | Fati-Language | Panel-F
