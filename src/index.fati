@@ -11,7 +11,7 @@ $progress = array(
     "File system and saving data" => 45,
     "First-run setup" => 40,
     "Games (Snake and Chess)" => 55,
-    "Networking (IP, TCP, DNS, HTTP)" => 50
+    "Networking (IP, TCP, DNS, HTTP, HTTPS)" => 50
 );
 
 $features = array(
@@ -20,7 +20,7 @@ $features = array(
     "First-run setup for your name and time zone",
     "Built-in games, including Snake and Chess",
     "Library manager (vk) with installable plugins",
-    "Built-in internet: IP, TCP, DHCP, DNS and HTTP"
+    "Built-in internet: IP, TCP, DHCP, DNS, HTTP and HTTPS"
 );
 
 // Add more creators here: "Name" => "profile link"
