@@ -19,7 +19,7 @@ This website runs on the **Fati** engine and is built with the following project
 - Build progress bars for each part of the OS
 - A list of the features we are working toward
 - The creators of the project, with links to their profiles
-- A link to the main GitHub repository
+- The current version with a download link, and a link to the main GitHub repository
 
 ## Project structure
 
@@ -57,7 +57,11 @@ $progress = array(
     "Shell and commands" => 60,
     "File system and saving data" => 45,
     "First-run setup" => 40,
-    "Games (Snake and Chess)" => 55
+    "Games (Snake and Chess)" => 55,
+    "Networking (IP, TCP, DNS, HTTP, HTTPS)" => 50,
+    "Scripts (.sh, .bat and .vk)" => 60,
+    "Video and mouse" => 45,
+    "Web browser" => 35
 );
 ```
 
@@ -69,7 +73,8 @@ $features = array(
     "Linux-style commands with history and Tab completion",
     "First-run setup for your name and time zone",
     "Built-in games, including Snake and Chess",
-    "Library manager (vk) with installable plugins"
+    "Library manager (vk) with installable plugins",
+    "Graphical web browser with pictures, tabs and Persian text"
 );
 ```
 
@@ -83,6 +88,15 @@ $creators = array(
     "AbolTB" => "https://github.com/AbolTB",
     "NewPerson" => "https://github.com/NewPerson"
 );
+```
+
+### After a new VotkaOS release
+
+Change the version. The download link always opens the newest release:
+
+```
+$version = "0.8.0";
+$download = "https://github.com/VotkaOS/Open-Source/releases/latest";
 ```
 
 ### Change the names and links

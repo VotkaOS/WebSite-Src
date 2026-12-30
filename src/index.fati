@@ -3,6 +3,8 @@ $os = "VotkaOS";
 $system = "VotkaOS | Fati-Language | Panel-F";
 $year = date("Y");
 $github = "https://github.com/VotkaOS/Open-Source";
+$version = "0.8.0";
+$download = "https://github.com/VotkaOS/Open-Source/releases/latest";
 
 // Change these numbers to match your real progress
 $progress = array(
@@ -11,7 +13,10 @@ $progress = array(
     "File system and saving data" => 45,
     "First-run setup" => 40,
     "Games (Snake and Chess)" => 55,
-    "Networking (IP, TCP, DNS, HTTP, HTTPS)" => 50
+    "Networking (IP, TCP, DNS, HTTP, HTTPS)" => 50,
+    "Scripts (.sh, .bat and .vk)" => 60,
+    "Video and mouse" => 45,
+    "Web browser" => 35
 );
 
 $features = array(
@@ -20,7 +25,11 @@ $features = array(
     "First-run setup for your name and time zone",
     "Built-in games, including Snake and Chess",
     "Library manager (vk) with installable plugins",
-    "Built-in internet: IP, TCP, DHCP, DNS, HTTP and HTTPS"
+    "Built-in internet: IP, TCP, DHCP, DNS, HTTP and HTTPS",
+    "Scripts: .sh, Windows .bat and our own .vk language",
+    "Graphical web browser with pictures, tabs and Persian text",
+    "Mouse in the shell: select, copy, paste and scroll",
+    "Plugin SDK with network, graphics, mouse and sound"
 );
 
 // Add more creators here: "Name" => "profile link"
@@ -54,7 +63,7 @@ $creators = array(
   .track { height: 16px; border: 2px solid #e8ecff; padding: 2px; }
   .fill { height: 100%; background: repeating-linear-gradient(90deg, #ffe45c 0 8px, transparent 8px 11px); }
   ul { padding-left: 20px; }
-  a.button { display: inline-block; margin-top: 40px; background: #c9cede; color: #0b1f8f; padding: 10px 18px; text-decoration: none; box-shadow: 6px 6px 0 #000; }
+  a.button { display: inline-block; margin: 40px 16px 0 0; background: #c9cede; color: #0b1f8f; padding: 10px 18px; text-decoration: none; box-shadow: 6px 6px 0 #000; }
   a.button:hover, a.button:focus-visible { background: #ffe45c; }
   a.creator { color: #e8ecff; }
   footer { margin-top: 56px; opacity: .75; }
@@ -62,10 +71,10 @@ $creators = array(
 </head>
 <body>
 <main>
-  <div class="bar"><span><?fati echo $os; ?> Setup</span><span>Building...</span></div>
+  <div class="bar"><span><?fati echo $os; ?> Setup</span><span>Version <?fati echo $version; ?></span></div>
 
   <h1><?fati echo $os; ?> is under construction <span class="cursor"></span></h1>
-  <p>We are building a small x86 operating system from scratch in C. It is not ready yet, but it is growing.</p>
+  <p>We are building a small x86 operating system from scratch in C. It is not finished yet, but you can already try version <?fati echo $version; ?>.</p>
 
   <h2>Build progress</h2>
   <?fati foreach ($progress as $name => $percent) { ?>
@@ -89,6 +98,7 @@ $creators = array(
     <?fati } ?>
   </ul>
 
+  <a class="button" href="<?fati echo $download; ?>">Download VotkaOS <?fati echo $version; ?></a>
   <a class="button" href="<?fati echo $github; ?>">Follow the project on GitHub</a>
 
   <footer>&copy; <?fati echo $year; ?> <?fati echo $system; ?></footer>
